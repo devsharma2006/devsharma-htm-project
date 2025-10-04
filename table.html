@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    h2 {
+      font-size: 28px;
+    }
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+    td {
+      border: 1px solid #000;
+      width: 60px;
+      height: 60px;
+      text-align: center;
+      vertical-align: middle;
+    }
+    td img {
+      width: 40px;
+      height: 40px;
+    }
+    .label {
+      border: none;
+      font-weight: bold;
+      font-size: 16px;
+      text-align: right;
+      padding-right: 10px;
+    }
+    a {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      text-decoration: none;
+      color: red;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<a href="#">Go Back</a>
+
+<h2>Create a Table which looks like this 👇</h2>
+
+<table>
+  <!-- Row 1 -->
+  <tr>
+    <td class="label">Starting position:</td>
+    <td><img src="white.png"></td>
+    <td><img src="black.png"></td>
+    <td><img src="white.png"></td>
+    <td><img src="black.png"></td>
+  </tr>
+  <!-- Row 2 -->
+  <tr>
+    <td class="label">Black moves ahead:</td>
+    <td><img src="black.png"></td>
+    <td></td>
+    <td><img src="white.png"></td>
+    <td><img src="black.png"></td>
+  </tr>
+  <!-- Row 3 -->
+  <tr>
+    <td class="label">White jumps:</td>
+    <td><img src="white.png"></td>
+    <td><img src="white.png"></td>
+    <td><img src="black.png"></td>
+    <td><img src="black.png"></td>
+  </tr>
+  <!-- Row 4 -->
+  <tr>
+    <td class="label">Black moves ahead:</td>
+    <td><img src="black.png"></td>
+    <td><img src="white.png"></td>
+    <td><img src="black.png"></td>
+    <td><img src="white.png"></td>
+  </tr>
+  <!-- Row 5 -->
+  <tr>
+    <td class="label">Black jumps:</td>
+    <td></td>
+    <td><img src="white.png"></td>
+    <td><img src="white.png"></td>
+    <td><img src="black.png"></td>
+  </tr>
+  <!-- Row 6 -->
+  <tr>
+    <td class="label">White moves ahead:</td>
+    <td><img src="white.png"></td>
+    <td></td>
+    <td><img src="black.png"></td>
+    <td><img src="black.png"></td>
+  </tr>
+</table>
+
+</body>
+</html>
